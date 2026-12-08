@@ -1,16 +1,36 @@
-## Hi there 👋
+# Olá, eu sou o Daniel Nascimento 👋
 
-<!--
-**kdodaniel2/kdodaniel2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Sistemas Sênior · Desenvolvedor Full Stack PHP/Laravel**\
+Promissão/SP · Aberto a oportunidades remotas
 
-Here are some ideas to get you started:
+Desenvolvo sistemas de gestão há cerca de 15 anos. Gosto de entender o processo
+do negócio de perto e transformar isso em software que as pessoas usam todos os dias.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 No que trabalho hoje
+
+Um ERP completo para a indústria, em produção, cobrindo:
+
+- **Fiscal:** emissão de NF-e, integração com a SEFAZ e GNRE
+- **Financeiro:** contas a pagar e receber, remessa bancária CNAB 240 e DRE
+- **Compras, estoque e produção:** do pedido à rastreabilidade
+- **RH:** ponto eletrônico e rotinas de departamento pessoal
+- **Integrações:** WhatsApp e atualizações em tempo real
+
+## 🛠️ Tecnologias
+
+- **Back-end:** PHP · Laravel · Livewire
+- **Front-end:** Vue.js · Tailwind CSS · JavaScript
+- **Dados:** PostgreSQL · MySQL · Power BI
+- **Infra e qualidade:** Docker · Linux · Git · Pest
+
+## 🎓 Formação
+
+- MBA em Inteligência Artificial e Big Data
+- Pós-graduação em Engenharia de Software
+- Graduação em Análise de Sistemas
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/kdodaniel2/)
+
+> 🔒 A maior parte do meu código está em repositórios privados, por ser de empresas e clientes.
